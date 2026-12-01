@@ -1,4 +1,18 @@
-# img2sonic — Where's the DJ?
+# img2sonic — wheresthedj?
+
+*an autonomous dj set, developed through an algorithm i created to transform images into sound.*
+
+## why i made this
+
+in a world of autonomous cars, ai agents, and less human intervention, now more than ever, i seek connection.
+
+i have been dj-ing on fm radio and for my friends, or even just for my notes app, for over two years now. oftentimes though, i am alone. weekly, wednesdays at 7pm chicago time to be exact, i give myself time to just spin. to hide in the attic of a decades-old building, blasting techno music. my music is not just for me though. it plays on 88.5 fm, to unnamed listeners that will likely never call in.
+
+no one can take that hour from me. and yet, when 8pm hits, i go back to studying: coding vr simulations, editing creative website installations, or desperately memorizing the proof of rabin's encryption scheme.
+
+about three years ago, i stumbled upon an application called sonic pi, a coding ide meant for live-coding djs. i was fascinated. i would sit and play with it for hours on end. i got a midi keyboard and created atmospheres that stay lost in the computerverse to this day.
+
+now, three years later, i wanted to bring the technologies i have learned together with the tools of my past, and see what happens when i step away from the decks and let my images take over. this is that set: an autonomous dj, built from an algorithm i wrote to turn pictures into sound.
 
 ## What this project is about
 
